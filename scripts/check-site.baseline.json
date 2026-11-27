@@ -1,0 +1,20 @@
+{
+  "note": "Pre-existing broken internal links (accepted baseline). Regenerate with --update-baseline.",
+  "broken": [
+    "con/about/index.html -> /labinate-apps/con/cards",
+    "con/about/index.html -> /labinate-apps/con/decks",
+    "con/build/index.html -> /labinate-apps/con/cards",
+    "con/build/index.html -> /labinate-apps/con/decks",
+    "con/contact/index.html -> /labinate-apps/con/cards",
+    "con/contact/index.html -> /labinate-apps/con/decks",
+    "con/cookies/index.html -> /labinate-apps/con/cards",
+    "con/cookies/index.html -> /labinate-apps/con/decks",
+    "con/index.html -> /labinate-apps/con/cards",
+    "con/index.html -> /labinate-apps/con/decks",
+    "con/privacy-policy/index.html -> /labinate-apps/con/cards",
+    "con/privacy-policy/index.html -> /labinate-apps/con/decks",
+    "con/terms-of-service/index.html -> /labinate-apps/con/cards",
+    "con/terms-of-service/index.html -> /labinate-apps/con/decks",
+    "guides/how-to-put-an-incomplete-degree-on-a-resume/index.html -> ../reverse-chronological-resume/"
+  ]
+}
